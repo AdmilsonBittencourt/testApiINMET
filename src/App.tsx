@@ -1,25 +1,20 @@
+// src/App.tsx
 import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import PaginaInicial from './pages/PaginaInicial';
+import DetalhesEstacao from './pages/DetalhesEstacao';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    // O BrowserRouter é o componente que ativa o roteamento na nossa aplicação.
+    <BrowserRouter>
+      {/* O Routes agrupa as diferentes rotas. */}
+      <Routes>
+        {/* Cada Route define uma correspondência entre uma URL (path) e um componente (element). */}
+        <Route path="/" element={<PaginaInicial />} />
+        <Route path="/estacao/:codigo" element={<DetalhesEstacao />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

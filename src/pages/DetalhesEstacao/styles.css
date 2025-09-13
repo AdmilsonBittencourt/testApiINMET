@@ -1,0 +1,52 @@
+/* src/pages/DetalhesEstacao/styles.css */
+.detalhes-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.tabela-detalhes {
+  margin-top: 20px;
+}
+
+.linha-detalhe {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.linha-detalhe:last-child {
+  border-bottom: none;
+}
+
+.chave-detalhe {
+  font-weight: bold;
+  color: #333;
+  flex-basis: 40%;
+}
+
+.valor-detalhe {
+  color: #555;
+  flex-basis: 60%;
+  text-align: right;
+}
+
+.botao-voltar {
+  margin-top: 30px;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  background-color: #282c34;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.botao-voltar:hover {
+  background-color: #4a5162;
+}
